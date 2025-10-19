@@ -40,7 +40,7 @@ export default function HomePage() {
         <section id="home" className="text-center py-12">
           <h2 className="text-4xl font-bold mb-4">Simple & Clean Design</h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Abdul 
+            Abdul Hanan
           </p>
           <button
             onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
@@ -55,7 +55,7 @@ export default function HomePage() {
           <h2 className="text-3xl font-bold mb-6">About Us</h2>
           <div className="grid md:grid-cols-2 gap-8">
             <div>
-              <p className="text-muted-foreground mb-4">
+              <p className="text-red-foreground mb-4">
                 We believe in the power of simplicity. This website demonstrates how effective design doesn't need to be
                 complicated or rely on heavy frameworks.
               </p>
@@ -66,7 +66,7 @@ export default function HomePage() {
             </div>
             <div className="bg-card p-6 rounded-lg border border-border">
               <h3 className="text-xl font-semibold mb-3">Our Values</h3>
-              <ul className="space-y-2 text-muted-foreground">
+              <ul className="space-y-5 text-muted-foreground">
                 <li>• Simplicity in design</li>
                 <li>• Fast loading times</li>
                 <li>• Accessible to everyone</li>
